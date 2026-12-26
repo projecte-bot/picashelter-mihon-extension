@@ -1,8 +1,35 @@
+# Build outputs and generated artifacts
 build/
 dist/
+*.apk
+*.apk.idsig
+*.jar
+*.dex
+*.class
+*.log
+__pycache__/
+*.pyc
+.venv/
+
+# Signing material and local secrets
 keystore/
+*.keystore
+*.jks
+*.p12
+*.pfx
+.env
+.env.*
+!.env.example
+local.properties
+
+# Local test material that may contain device, account, or environment details
+docs/logs/
+docs/screenshots/
+
+# Archives, checksums, and editor/OS clutter
 *.zip
 *.sha256
+SHA256SUMS.txt
 .idea/
 .vscode/
 Thumbs.db
