@@ -3,8 +3,9 @@
 > **内容提示：** 本项目面向含 18+ 内容的站点，仅适合达到所在地区法定年龄的用户。
 > 请自行确认当地法律、站点条款与内容合规要求。
 >
-> 本仓库只发布可公开分享的源码与构建资料，**不包含**预编译 APK、签名密钥库、
-> 界面截图、测试日志、设备信息或本机构建路径。
+> Git 源码树只包含可公开分享的源码与构建资料，**不包含**签名密钥库、界面截图、
+> 测试日志、设备信息或本机构建路径。预编译 APK 只作为 [GitHub Release][release]
+> 的二进制资产单独发布，不提交到 Git。
 
 这是一个独立的第三方 Mihon / Tachiyomi 扩展源码项目。扩展从站点公开接口读取图集列表、
 搜索结果与详情，并把章节和图片地址交给宿主应用处理；不包含账号、Cookie、登录或付费接口，
@@ -48,6 +49,16 @@
 旧运行时仍保留的字段、构造器和方法。兼容层只参与编译，不会打包进最终 APK。原始项目记录
 该源码面向官方 Mihon 0.21.x 及保留了旧 API 的归心运行时；具体宿主版本的兼容性需要自行验证。
 
+## 预编译版本
+
+[v1.0.0 Release][release] 提供签名成品：
+
+- `picashelter-mihon-v1.0.0.apk`：可安装的 Mihon/Tachiyomi 扩展；
+- `picashelter-mihon-v1.0.0.apk.idsig`：可选的 Android v4 签名附属文件，普通安装只需 APK。
+
+这些文件是 Release 的二进制资产，不进入 Git 源码树。下载后请核对 Release 页面列出的
+SHA-256 和签名证书指纹。
+
 ## 构建
 
 源码仓库不附带签名密钥或宿主运行时。构建前请准备 JDK 17、Android SDK、Android build-tools、
@@ -73,14 +84,15 @@ pwsh -NoProfile -File ./tools/build.ps1 `
 1. 站点接口来自公开 PWA 前端观察，可能随站点更新而变化；域名或字段变动后需要更新源码。
 2. 第三方扩展可能需要在宿主应用中手动信任；NSFW 内容还可能被宿主的警告过滤隐藏。
 3. 原始项目仅在有限的模拟器环境中验证过；真机、其他版本和其他分支需要自行检查。
-4. 站点内容受第三方版权与当地法律约束。本项目只提供源码，不包含或分发站点图集内容。
+4. 站点内容受第三方版权与当地法律约束。本项目只提供源码与 Release 中的预编译成品，
+   不包含或分发站点图集内容。
 
 ## 隐私与发布范围
 
-为降低泄露风险，以下内容没有进入本仓库，并已在 `.gitignore` 中默认忽略：
+为降低泄露风险，以下内容没有进入 Git 源码树，并已在 `.gitignore` 中默认忽略：
 
 - 签名密钥库、私钥、`.env`、`local.properties` 等凭据或本机配置；
-- `APK`、`dist/`、`build/`、源码压缩包及校验和文件；
+- `dist/`、`build/`、源码压缩包及校验和文件（预编译 APK 只作为 Release 资产单独发布）；
 - 测试日志、`logcat`、设备或模拟器信息、界面截图；
 - 含本机绝对路径的原始测试报告和打包脚本。
 
@@ -91,3 +103,5 @@ pwsh -NoProfile -File ./tools/build.ps1 `
 扩展源码按 Apache License 2.0 提供，见 [`LICENSE`](LICENSE) 与 [`NOTICE.md`](NOTICE.md)。
 `api-compat/mihon-0.21.3/` 来自 Mihon v0.21.3 的 `source-api`，按 Apache License 2.0 分发，
 其许可全文位于该目录的 `LICENSE`。
+
+[release]: https://github.com/projecte-bot/picashelter-mihon-extension/releases/tag/v1.0.0
