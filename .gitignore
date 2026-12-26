@@ -1,0 +1,9 @@
+build/
+dist/
+keystore/
+*.zip
+*.sha256
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store
