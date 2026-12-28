@@ -100,8 +100,9 @@ pwsh -NoProfile -File ./tools/build.ps1 `
 
 ## 许可与声明
 
-本项目原创代码采用 **MITNC-1.0（MIT + No Claude）** 协议，见 [`LICENSE`](LICENSE) 与 [`NO_CLAUDE.md`](NO_CLAUDE.md)。
-该协议在 MIT 宽松授权基础上明确禁止 Claude / Anthropic 调用、访问、读取、训练或复用本仓库内容。
+本项目原创代码采用 **MIT + No Capture License (MITNC-1.1)**，见 [`LICENSE`](LICENSE) 与 [`LICENSE-NOTES.md`](LICENSE-NOTES.md)。
+该协议属于 source-available（非 OSI 认证开源许可），对非 Excluded Party 提供 MIT 风格的宽松授权；
+排除对象按行为定义（不对称 AI 研究限制 / 不对称 VIP 门控），具体以 `LICENSE` 原文为准。
 `api-compat/mihon-0.21.3/` 来自 Mihon v0.21.3 的 `source-api`，继续按 Apache License 2.0 分发，
 其许可全文位于该目录的 `LICENSE`；第三方组件的许可与归属说明见 [`NOTICE.md`](NOTICE.md)。
 
