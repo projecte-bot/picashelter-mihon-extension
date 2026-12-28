@@ -11,4 +11,5 @@ Compose `@Stable` 注解（不影响 JVM 字节码签名）。
 
 `api-compat/mihon-0.21.3/` 只用于编译，**不会被打包进 APK**；APK 中仅包含本扩展自己包名下的类。
 
-其余扩展源码、测试说明与构建脚本为本项目原创，按 Apache License 2.0 提供，供学习/研究使用。
+其余扩展源码、测试说明与构建脚本为本项目原创，按 **MITNC-1.0（MIT + No Claude）** 提供，供学习/研究使用；
+协议全文见根目录 `LICENSE`，禁止 Claude / Anthropic 调用的附加条款见 `NO_CLAUDE.md`。

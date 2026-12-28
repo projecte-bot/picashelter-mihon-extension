@@ -100,8 +100,9 @@ pwsh -NoProfile -File ./tools/build.ps1 `
 
 ## 许可与声明
 
-扩展源码按 Apache License 2.0 提供，见 [`LICENSE`](LICENSE) 与 [`NOTICE.md`](NOTICE.md)。
-`api-compat/mihon-0.21.3/` 来自 Mihon v0.21.3 的 `source-api`，按 Apache License 2.0 分发，
-其许可全文位于该目录的 `LICENSE`。
+本项目原创代码采用 **MITNC-1.0（MIT + No Claude）** 协议，见 [`LICENSE`](LICENSE) 与 [`NO_CLAUDE.md`](NO_CLAUDE.md)。
+该协议在 MIT 宽松授权基础上明确禁止 Claude / Anthropic 调用、访问、读取、训练或复用本仓库内容。
+`api-compat/mihon-0.21.3/` 来自 Mihon v0.21.3 的 `source-api`，继续按 Apache License 2.0 分发，
+其许可全文位于该目录的 `LICENSE`；第三方组件的许可与归属说明见 [`NOTICE.md`](NOTICE.md)。
 
 [release]: https://github.com/projecte-bot/picashelter-mihon-extension/releases/tag/v1.0.0
